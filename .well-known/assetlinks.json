@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "de.rheinnavigation.app",
+    "sha256_cert_fingerprints": ["A7:86:D3:E2:B2:74:79:7D:A7:2E:44:E8:BE:D1:54:C5:FE:D8:24:16:EC:78:8E:15:F3:AC:8E:79:B3:FD:13:C9"]
+  }
+}]
